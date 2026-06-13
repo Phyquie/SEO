@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 24 15% 96%;
+  --foreground: 20 15% 12%;
+  --primary: 16 90% 54%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 196 64% 89%;
+  --secondary-foreground: 210 20% 20%;
+  --muted: 24 15% 90%;
+  --muted-foreground: 20 10% 35%;
+  --accent: 38 96% 74%;
+  --accent-foreground: 20 30% 18%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 20 10% 80%;
+  --input: 20 10% 80%;
+  --ring: 16 90% 54%;
+  --radius: 12px;
+  --surface: 0 0% 100%;
+  --glow-1: rgba(255, 181, 135, 0.4);
+  --glow-2: rgba(130, 206, 255, 0.4);
+}
+
+.dark {
+  --background: 222 24% 10%;
+  --foreground: 20 15% 92%;
+  --primary: 16 90% 60%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 18% 22%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 220 16% 18%;
+  --muted-foreground: 210 10% 65%;
+  --accent: 38 55% 30%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 72% 52%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 220 12% 25%;
+  --input: 220 12% 25%;
+  --ring: 16 90% 60%;
+  --surface: 222 22% 14%;
+  --glow-1: rgba(255, 140, 90, 0.2);
+  --glow-2: rgba(70, 140, 200, 0.2);
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: radial-gradient(circle at 20% 20%, var(--glow-1), transparent 45%),
+    radial-gradient(circle at 80% 10%, var(--glow-2), transparent 40%),
+    hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+.bg-surface {
+  background-color: hsl(var(--surface));
+}
